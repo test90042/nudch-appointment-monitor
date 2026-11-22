@@ -2,10 +2,10 @@
   "version": 1,
   "lastKnownAvailability": false,
   "availabilityFingerprint": null,
-  "consecutiveErrors": 0,
-  "outageNotified": false,
-  "failureStartedAt": null,
-  "lastStateChangeAt": "2026-11-20T12:16:19.153Z",
-  "lastNotificationAt": "2026-11-20T11:34:02.308Z",
-  "lastError": null
+  "consecutiveErrors": 1,
+  "outageNotified": true,
+  "failureStartedAt": "2026-11-22T11:45:50.004Z",
+  "lastStateChangeAt": "2026-11-22T11:45:50.004Z",
+  "lastNotificationAt": "2026-11-22T11:45:50.004Z",
+  "lastError": "The portal is still loading or returned its transient error shell."
 }
