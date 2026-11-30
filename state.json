@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "lastKnownAvailability": true,
-  "availabilityFingerprint": "03.03.2027T08:50",
+  "lastKnownAvailability": false,
+  "availabilityFingerprint": null,
   "consecutiveErrors": 0,
   "outageNotified": false,
   "failureStartedAt": null,
-  "lastStateChangeAt": "2026-11-30T10:51:36.899Z",
+  "lastStateChangeAt": "2026-11-30T10:57:35.211Z",
   "lastNotificationAt": "2026-11-30T10:51:36.899Z",
   "lastError": null
 }
