@@ -2,10 +2,10 @@
   "version": 1,
   "lastKnownAvailability": false,
   "availabilityFingerprint": null,
-  "consecutiveErrors": 0,
-  "outageNotified": false,
-  "failureStartedAt": null,
-  "lastStateChangeAt": "2026-12-17T10:09:40.764Z",
-  "lastNotificationAt": "2026-12-17T10:03:38.534Z",
-  "lastError": null
+  "consecutiveErrors": 1,
+  "outageNotified": true,
+  "failureStartedAt": "2026-12-23T10:10:24.740Z",
+  "lastStateChangeAt": "2026-12-23T10:10:24.740Z",
+  "lastNotificationAt": "2026-12-23T10:10:24.740Z",
+  "lastError": "Portal probe failed: page.goto: Timeout 30000ms exceeded."
 }
