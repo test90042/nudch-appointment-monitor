@@ -2,10 +2,10 @@
   "version": 1,
   "lastKnownAvailability": false,
   "availabilityFingerprint": null,
-  "consecutiveErrors": 62,
+  "consecutiveErrors": 63,
   "outageNotified": true,
   "failureStartedAt": "2026-12-23T10:10:24.740Z",
   "lastStateChangeAt": "2026-12-23T10:10:24.740Z",
   "lastNotificationAt": "2026-12-23T10:10:24.740Z",
-  "lastError": "Portal probe failed: page.goto: net::ERR_ADDRESS_UNREACHABLE at [URL]"
+  "lastError": "Portal probe failed: page.goto: Timeout 30000ms exceeded."
 }
